@@ -1,0 +1,343 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f1f5f9;
+    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+    background-size: 24px 24px;
+    color: #1e293b;
+    line-height: 1.75;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+/* Khung chứa chính */
+.container {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px 45px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+/* Phần đầu trang */
+header {
+    text-align: center;
+    padding: 35px 20px;
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: #ffffff;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 2.2rem;
+    letter-spacing: 0.5px;
+    margin: 0 0 8px 0;
+}
+
+.subtitle {
+    color: #dbeafe;
+    font-size: 1.02rem;
+    margin: 0;
+}
+
+/* Thanh điều hướng bám dính */
+nav {
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    padding: 10px 15px;
+    border-radius: 50px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    border: 1px solid #e2e8f0;
+    margin-bottom: 35px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+.menu a:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+/* Tiêu đề các mục */
+h2 {
+    color: #0f172a;
+    font-size: 1.45rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-top: 42px;
+    margin-bottom: 20px;
+}
+
+h2::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 24px;
+    background-color: #2563eb;
+    border-radius: 4px;
+}
+
+h3 {
+    color: #1d4ed8;
+    font-size: 1.15rem;
+    margin-top: 28px;
+    margin-bottom: 10px;
+}
+
+/* Khung giới thiệu */
+.intro-box {
+    background-color: #eff6ff;
+    padding: 22px 26px;
+    border-left: 4px solid #2563eb;
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 25px;
+}
+
+.intro-box p:first-child { margin-top: 0; }
+.intro-box p:last-child { margin-bottom: 0; }
+
+/* Bảng thông tin */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+
+th, td {
+    padding: 13px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:last-child th,
+tr:last-child td {
+    border-bottom: none;
+}
+
+th {
+    background-color: #f8fafc;
+    width: 34%;
+    color: #334155;
+    font-weight: 600;
+}
+
+tr:hover td {
+    background-color: #f8fafc;
+}
+
+/* Danh sách điểm mạnh */
+.skill-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    display: grid;
+    gap: 12px;
+}
+
+.skill-list li {
+    background-color: #f8fafc;
+    padding: 14px 18px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-list li:hover {
+    transform: translateX(4px);
+    border-color: #93c5fd;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+/* Hình ảnh & Video */
+.media-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 14px 0 24px 0;
+}
+
+img, video {
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Khung định hướng tương lai */
+.career-box {
+    background: linear-gradient(to bottom right, #f8fafc, #eff6ff);
+    padding: 24px 28px;
+    border-radius: 12px;
+    border: 1px solid #bfdbfe;
+}
+
+.career-box ul {
+    padding-left: 20px;
+}
+
+.career-box li {
+    margin-bottom: 10px;
+}
+
+/* Biểu mẫu liên hệ */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.contact-form label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #334155;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    background-color: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.contact-form button {
+    width: fit-content;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 6px;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+.contact-form button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* Nút bấm cuối trang */
+.footer-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.btn-footer-send {
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-footer-send:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.btn-top {
+    text-decoration: none;
+    background-color: #e2e8f0;
+    color: #1e293b;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.btn-top:hover {
+    background-color: #cbd5e1;
+}
+
+/* Chân trang */
+footer {
+    text-align: center;
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Tối ưu trên điện thoại */
+@media (max-width: 640px) {
+    .container { padding: 24px 18px; }
+    h1 { font-size: 1.7rem; }
+    nav { border-radius: 12px; }
+    th, td { padding: 10px 12px; font-size: 14px; }
+}
